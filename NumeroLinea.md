@@ -1,0 +1,1 @@
+Clase integrada en TextEditor para numerar las lineas al momento de la edición del texto dentro del editor
