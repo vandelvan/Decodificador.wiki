@@ -1,0 +1,1 @@
+Esta clase principal crea un objeto de la clase `TextEditor` para abrir el editor de texto principal para manipular nuestro codigo
