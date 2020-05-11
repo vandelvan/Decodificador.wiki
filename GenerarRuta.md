@@ -1,0 +1,1 @@
+Clase que retorna la ruta en la que se guardará un archivo
