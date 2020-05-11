@@ -2,7 +2,7 @@ Esta clase contiene todos los componentes visuales necesarios para el Editor de 
 ## Funciones
 ### guardarActionPerformed
 Metodo para "Guardar como"
-Abre la ventana emergente para elegir un nombre para nuestro archivo y si queremos guardarlo como un archivo `.txt` o un `.mem`
+Abre la ventana emergente ([`SelectName`](https://github.com/vandelvan/Decodificador/blob/master/InstructionSet/src/main/SelectName.java)) para elegir un nombre para nuestro archivo y si queremos guardarlo como un archivo `.txt` o un `.mem`
 ### guardarNormalActionPerformed
 Guarda el archivo ya abierto
 ### resetActionPerformed
