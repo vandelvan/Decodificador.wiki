@@ -5,4 +5,4 @@
 * _[Garibaldi Oliva Ricardo Daniel](https://github.com/ricky-daniel13)_
 * _[Orozco Torrez José Iván](https://github.com/vandelvan)_
 * _[Padilla Valdez Gustavo](https://github.com/Piloalucard)_
-* _[Sandoval Marquez Anthony Esteven](https://github.com/Za
+* _[Sandoval Marquez Anthony Esteven](https://github.com/Zaikron)_
