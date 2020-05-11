@@ -1,1 +1,1 @@
-Esta clase principal crea un objeto de la clase `TextEditor` para abrir el editor de texto principal para manipular nuestro codigo
+Esta clase principal crea un objeto de la clase [`TextEditor`](https://github.com/vandelvan/Decodificador/wiki/TextEditor) para abrir el editor de texto principal para manipular nuestro codigo
