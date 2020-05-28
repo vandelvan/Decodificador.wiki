@@ -1,1 +1,0 @@
-Clase para seleccionar el nombre y tipo de el archivo a guardar
